@@ -222,6 +222,7 @@ type Sheet =
   | "menu"
   | "notifications"
   | "balance"
+  | "activityBonuses"
   | "level"
   | "rules"
   | "referrals"
@@ -380,6 +381,7 @@ function App() {
       (o) => operationFilter === "all" || o.currency === operationFilter,
     ) || [];
   const titles: Record<NonNullable<Sheet>, string> = {
+    activityBonuses: "Бонусы за активность",
     menu: "Клуб LEROY",
     notifications: "Уведомления",
     balance: "О ваших начислениях",
@@ -558,10 +560,10 @@ function App() {
                     <p className="status-caption">Уровень назначает менеджер.</p>
                   </div>
                   <div className="status-features">
-                    <span>
+                    <button type="button" onClick={() => setSheet("activityBonuses")}>
                       <Icon name="bonus" size={18} />
-                      Бонусы за активность
-                    </span>
+                      Бонусы за активность <Icon name="chevron" size={13} />
+                    </button>
                     <span>
                       <Icon name="projects" size={18} />
                       Вознаграждение за проекты
@@ -950,6 +952,18 @@ function App() {
                 считается по курсу каждой операции. Рублёвая стоимость ранее начисленных бонусов сохраняется.
                 Условия и сроки выплаты уточняйте у менеджера.
               </p>
+            </div>
+          )}
+          {sheet === "activityBonuses" && (
+            <div className="prose">
+              <h3>За закрытие проекта</h3>
+              <p>После сдачи проекта клиенту и подтверждения начисления вы получаете бонус в LR. Вознаграждение за участие в проекте начисляется отдельно в рублях.</p>
+              <h3>За рекламные отметки</h3>
+              <p>За каждую подтверждённую рекламную отметку начисляется 500 LR (500 ₽). Зачитывается до двух отметок в месяц.</p>
+              <h3>За приглашённого дизайнера</h3>
+              <p>Пригласите дизайнера по своей реферальной ссылке. Когда его первый проект сдадут клиенту и начисление подтвердят, вы получите бонус в LR в размере 10% от суммы этого проекта.</p>
+              <h3>Сезонные и акционные бонусы</h3>
+              <p>Бонусы начисляются по условиям конкретной акции. Размер, сроки и условия участия указаны в её анонсе.</p>
             </div>
           )}
           {sheet === "level" && data && (
