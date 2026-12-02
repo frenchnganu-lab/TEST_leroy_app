@@ -493,7 +493,7 @@ function App() {
                         L
                       </span>
                     </div>
-                    <div className="balance-unit">LR · остаток после обналичивания</div>
+                    <div className="balance-unit">LR</div>
                     <p className="small">Начислено: {format(data.balance.bonus_accrued_lr ?? data.balance.bonus_lr)} LR<br />Обналичено: {format(data.balance.bonus_redeemed_lr ?? 0)} LR</p>
                     <p className="exchange gold">
                       {data.rub_per_lr && data.rub_per_lr > 0 ? (
