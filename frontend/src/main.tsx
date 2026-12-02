@@ -133,7 +133,7 @@ function Mentions({ demoMode }: { demoMode: boolean }) {
     <form className="panel mention-form" onSubmit={e => void submit(e)}>
       <label htmlFor="mention-url">Ссылка на публикацию</label>
       <input id="mention-url" type="url" inputMode="url" placeholder="https://www.instagram.com/p/…" value={url} onChange={e => setUrl(e.target.value)} disabled={!!open || loading || sending || !ready} aria-describedby="mention-help" />
-      <p id="mention-help" className="small">Следующая отправка доступна после зачтения предыдущей отметки.</p>
+      <p id="mention-help" className="small">Следующая отправка доступна после зачтения предыдущей отметки.<br />Лимит зачтённых отметок — не более 2 штук в месяц.</p>
       <button className="button gold-button full" disabled={!!open || loading || sending || !ready} type="submit">{sending ? "Отправка…" : open ? "Ожидает проверки" : "Отправить на проверку"}</button>
     </form>
     {error && <p role="alert">{error}</p>}
