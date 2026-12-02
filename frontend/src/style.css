@@ -280,6 +280,20 @@ p {
 .commission-line > svg {
   color: var(--gold);
 }
+.new-year-offer {
+  margin-top: 20px;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid rgba(210, 176, 113, 0.35);
+}
+.new-year-offer h2 {
+  margin: 0 0 8px;
+  color: #e3c58d;
+  font-size: clamp(18px, 2.5vw, 22px);
+}
+.new-year-offer p {
+  margin: 0;
+  line-height: 1.5;
+}
 .status-card {
   margin: 0 20px 25px;
   padding: 19px 15px;
