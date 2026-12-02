@@ -288,12 +288,11 @@ p {
 .new-year-offer h2 {
   margin: 0 0 8px;
   color: #e3c58d;
-  font-size: clamp(24px, 4vw, 32px);
+  font-size: clamp(18px, 2.5vw, 22px);
 }
 .new-year-offer p {
   margin: 0;
-  font-size: clamp(17px, 2.6vw, 21px);
-  line-height: 1.85;
+  line-height: 1.5;
 }
 .new-year-offer mark,
 .new-year-offer strong {
