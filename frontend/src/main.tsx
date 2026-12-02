@@ -497,7 +497,7 @@ function App() {
                           1 LR = {format(data.rub_per_lr)} ₽
                           <span>
                             Эквивалент{" "}
-                            {format(data.balance.bonus_lr * data.rub_per_lr)} ₽
+                            {format(data.balance.bonus_remaining_rub ?? data.balance.bonus_lr * data.rub_per_lr)} ₽
                           </span>
                         </>
                       ) : (

@@ -199,6 +199,11 @@ def cabinet(authorization: str | None = Header(default=None)):
                     "commission_accrued_rub, commission_paid_rub, bonus_accrued_lr, bonus_redeemed_lr "
                     "FROM leroy_private.get_settlement_balance(%s)", (telegram_id,)
                 ).fetchone()
+                balance = dict(balance)
+                balance["bonus_remaining_rub"] = conn.execute(
+                    "SELECT COALESCE(SUM(round((amount - COALESCE(settled_amount, 0)) * rub_per_lr, 2)), 0) AS remaining "
+                    "FROM public.ledger_entries WHERE designer_id = %s AND currency = 'LR'", (did,)
+                ).fetchone()["remaining"]
                 phase = "operations"
                 operations = conn.execute(
                     "SELECT e.operation_type, e.currency, e.amount, e.event_at, e.settled_at, e.settled_amount, p.order_number, "

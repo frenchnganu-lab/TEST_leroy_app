@@ -19,7 +19,8 @@ export type Cabinet = {
   balance: {
     commission_rub: number; bonus_lr: number;
     commission_accrued_rub?: number; commission_paid_rub?: number;
-    bonus_accrued_lr?: number; bonus_redeemed_lr?: number;
+    bonus_accrued_lr?: number;
+    bonus_remaining_rub?: number; bonus_redeemed_lr?: number;
   };
   project_summary: {
     active: number;

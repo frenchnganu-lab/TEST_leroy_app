@@ -93,6 +93,8 @@ def test_all_data_queries_are_scoped_to_authenticated_designer(monkeypatch):
                   'bonus_accrued_lr': 21000, 'bonus_redeemed_lr': 10000})
             if query.startswith('SELECT'):
                 assert params == ('OWN',)
+                if 'AS remaining' in query:
+                    return Result({'remaining': 1000})
                 if 'SUM(amount)' in query:
                     return Result({'commission_rub': 0, 'bonus_lr': 0})
                 if 'AS delivered' in query:
