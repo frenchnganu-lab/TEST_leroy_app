@@ -288,11 +288,29 @@ p {
 .new-year-offer h2 {
   margin: 0 0 8px;
   color: #e3c58d;
-  font-size: clamp(18px, 2.5vw, 22px);
+  font-size: clamp(24px, 4vw, 32px);
 }
 .new-year-offer p {
   margin: 0;
+  font-size: clamp(17px, 2.6vw, 21px);
+  line-height: 1.85;
+}
+.new-year-offer mark,
+.new-year-offer strong {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0 0.4em;
+  border: 1px solid #a58957;
+  border-radius: 6px;
+  background: transparent;
+  color: #f3d9a8;
+  font-weight: 700;
   line-height: 1.5;
+}
+.new-year-offer strong {
+  border-color: #e3c58d;
+  background: #e3c58d;
+  color: #201a11;
 }
 .status-card {
   margin: 0 20px 25px;

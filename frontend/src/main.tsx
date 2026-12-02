@@ -534,10 +534,10 @@ function App() {
                 <section className="new-year-offer panel" aria-labelledby="new-year-offer-title">
                   <h2 id="new-year-offer-title">Новогоднее предложение</h2>
                   <p>
-                    Приведите клиента в декабре 2026 года. Если он оформит заказ
-                    до конца года, ваша бонусная ставка вырастет на{' '}
-                    <strong>3 процентных пункта</strong> для всех заказов,
-                    оформленных в 2027 году.
+                    Приведите клиента <mark>в декабре 2026 года</mark>.
+                    Если он оформит заказ <mark>до конца 2026 года</mark>,
+                    вы получите <strong>+3 процентных пункта</strong> к своей
+                    бонусной ставке по всем заказам, оформленным в 2027 году.
                   </p>
                 </section>
                 <section className="status-card panel">
