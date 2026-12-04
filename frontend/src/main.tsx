@@ -24,6 +24,7 @@ const names: Record<string, string> = {
   project_bonus: "Бонус за закрытый проект",
   mention_bonus: "Рекламная отметка",
   event_bonus: "Участие в мероприятии",
+  seasonal_bonus: "Сезонный бонус за игры",
   referral_bonus: "Приглашение дизайнера",
   welcome_bonus: "Приветственный подарок",
 };
